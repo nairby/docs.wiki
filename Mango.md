@@ -1,13 +1,13 @@
 ----
 
-Device location
+## Device location
 
 - Mango router nearer the door of the office - to allow signal to reach front counter easily
 - iPhone - in office with good mobile signal, probably on desk near window
 
 ----
 
-Power on
+## Power on
 
 - Connect Mango to power (micro USB).
 - Allow a minute or two to finish it's startup.
@@ -17,15 +17,15 @@ Power on
 
 ----
 
-First time configuration on till:
+## First time configuration on till:
 
-- Connect to the wifi network: Mango
-- Password is: CrazyMeBake
+- Connect to the wifi network: **Mango**
+- Password is: _[see post-it]_
 - Check internet connectivity
 
 ----
 
-Troubleshooting
+## Troubleshooting
 
 As with most computer networking it can sometimes help to switch everything off.
 
